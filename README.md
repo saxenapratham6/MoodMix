@@ -18,6 +18,12 @@
 
 Pick a mood and MoodMix builds a queue **only from your playlist** (no songs Spotify slips in), leaning on the songs you play most. It orders them so each one flows into the next (matching keys and tempos, shaping the energy) and plays them on your Spotify. It learns from your skips, and on the iPhone you can swipe through new songs similar to yours.
 
+![MoodMix: pick a mood, get a queue ordered by key, tempo and energy, and it learns from skips](docs/assets/moodmix-demo.gif)
+
+*An animated walkthrough of the Mac widget with invented songs. Drawn to show the flow, not a screen recording.*
+
+**How a mix is made, in short:** MoodMix picks songs from your playlist that fit the mood (weighted toward the ones you play most), orders them so each neighbor shares a compatible key and a close tempo while the energy follows the shape you chose, then plays them on your Spotify. Skips and full listens adjust each song's fit for next time.
+
 > Requires **Spotify Premium** (Spotify only lets Premium accounts be controlled by other apps). An **Anthropic API key** is recommended for labeling each song's mood.
 
 ## Contents
